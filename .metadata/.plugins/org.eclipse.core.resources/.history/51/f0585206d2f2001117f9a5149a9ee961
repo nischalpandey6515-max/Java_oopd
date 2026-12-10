@@ -1,0 +1,24 @@
+package Week2;
+
+class GrandParent{
+void displayGrant(){
+	System.out.print("I am GrandParent");
+}
+}
+
+class Parent extends GrandParent{
+	void displayParent() {
+		System.out.print("I am Parent");
+		
+	}
+}
+
+class Child extends Parent{
+	void displaychild() {
+		System.out.print("I am Child");
+	}
+}
+public class Task_4 {
+public static void main(String[] args) {
+}
+}

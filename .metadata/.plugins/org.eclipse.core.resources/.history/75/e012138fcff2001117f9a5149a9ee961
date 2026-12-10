@@ -1,0 +1,28 @@
+package Week2;
+
+public class Person{
+  String name; 
+  int age; 
+  
+}
+
+class Employee extends Person{
+	int employeeId;
+
+	Employee (String n, int a, int id){
+		name = n;
+		age = a;
+		employeeId = id;
+	}
+	Void display() {
+		System.out.println(name+" " +age+" "+ employeeId);
+		
+	}
+}
+public class Main{
+public static void main (String[] args) {
+	
+	Employee e = new Employee ("BIC" , 10 , 1);
+	e.display();
+}
+}
