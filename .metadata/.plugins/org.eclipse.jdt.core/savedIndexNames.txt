@@ -1,5 +1,0 @@
-INDEX VERSION 1.134+C:\Users\nisch\eclipse-workspace\.metadata\.plugins\org.eclipse.jdt.core
-1283954658.index
-1865797976.index
-3572231440.index
-998287220.index
